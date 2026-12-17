@@ -1,0 +1,19 @@
+smolvla-feature-cache-tensorrt: cache-accelerated fine-tuning and parity-gated TensorRT deployment of SmolVLA
+Copyright 2026 the smolvla-feature-cache-tensorrt authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software adapted from LeRobot
+(https://github.com/huggingface/lerobot, commit e5be0c16be1df4ae004abb4167842a7456c4cd54),
+Copyright 2025 The HuggingFace Inc. team, licensed under the Apache License, Version 2.0.
+Adapted and modified files:
+  code/export/smolvla_stages.py  - SmolVLA inference split into vision / prefix / expert-step stages
+                                   (from smolvla/smolvlm_with_expert.py and smolvla/modeling_smolvla.py)
+  code/cache/layer_cache.py      - cached-prefix forward pass for training
+                                   (from smolvla/smolvlm_with_expert.py)
+The changes are described in THIRD_PARTY.md and in the header of each file.
+LeRobot itself ships no NOTICE file at that commit.
+
+Models, datasets, simulators and NVIDIA tools used by this code are downloaded or installed
+separately at pinned versions and are not redistributed here; their licences are listed in
+THIRD_PARTY.md.
